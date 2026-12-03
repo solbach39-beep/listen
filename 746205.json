@@ -1,8 +1,20 @@
 {
-  "name": "Chef 2026",
+  "name": "Neuer Versuch",
   "type": "stalker",
-  "url": "http://avare.kingtv.pw/c/",
-  "macAddress": "00:1A:79:83:7F:D0",
+  "url": "http://45.158.184.136:8080/c/",
+  "macAddress": "00:1A:79:AA:5A:36",
+  "macs": [
+    "00:1A:79:AA:5A:36",
+    "00:1A:79:BE:88:2B",
+    "00:1A:79:08:42:10",
+    "00:1A:79:10:40:94",
+    "00:1A:79:52:36:F8",
+    "00:1A:79:4D:05:FF",
+    "00:1A:79:10:3D:75",
+    "00:1A:79:08:EC:EB",
+    "00:1A:79:08:4C:F8",
+    "00:1A:79:AF:3A:BD"
+  ],
   "germanOnly": true,
   "active": true
 }
