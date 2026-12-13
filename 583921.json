@@ -1,8 +1,18 @@
 {
-  "name": "6 Club",
+  "name": "1 Hondurs",
   "type": "stalker",
-  "url": "http://clubxxc.com:8080/c",
-  "macAddress": "00:1a:79:4d:06:fb",
+  "url": "http://jellyiptv.streamtv.to:8080/c/",
+  "macAddress": "00:1A:79:53:A2:44",
+  "macs": [
+    "00:1A:79:53:A2:44",
+    "00:1A:79:43:4F:71",
+    "00:1A:79:64:38:5B",
+    "00:1A:79:75:29:4F",
+    "00:1A:79:D9:2E:B4",
+    "00:1A:79:D9:46:B9",
+    "00:1A:79:72:E5:EA",
+    "00:1A:79:5D:31:29"
+  ],
   "germanOnly": true,
   "active": true
 }
